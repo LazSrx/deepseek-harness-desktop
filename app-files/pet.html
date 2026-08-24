@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>DSH Pet</title>
+  <link rel="stylesheet" href="pet.css" />
+</head>
+<body>
+  <div id="pet-root" data-hidden="true">
+    <!-- Speech bubble: title + collapsible body -->
+    <div id="bubble" class="bubble" role="status" aria-live="polite">
+      <div class="bubble-head">
+        <span id="bubble-title">…</span>
+        <span id="bubble-kind" class="kind" aria-hidden="true">✦</span>
+      </div>
+      <div id="bubble-body" class="bubble-body" hidden></div>
+      <div id="bubble-more" class="bubble-more">展开 ▾</div>
+    </div>
+    <!-- Pet -->
+    <div id="pet" class="pet" title="DeepSeek Harness 小助手">
+      <div class="pet-face" aria-hidden="true">
+        <span class="eye left"></span>
+        <span class="eye right"></span>
+        <span class="mouth"></span>
+      </div>
+      <div class="pet-shadow" aria-hidden="true"></div>
+    </div>
+  </div>
+  <script src="pet.js"></script>
+</body>
+</html>
